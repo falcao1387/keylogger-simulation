@@ -1,73 +1,64 @@
-# Keylogger Simulation Lab
+# ⌨️ Keylogger Simulation Lab
 
-Laboratório educacional em Python para estudar, de forma controlada, como funciona o registro de entradas e como ferramentas defensivas podem identificar e reduzir riscos associados a keyloggers.
+> 🛡️ Laboratório educacional em Python para estudar o registro de entradas e entender como identificar e reduzir riscos associados a keyloggers.
 
-> **Aviso:** este projeto é exclusivamente para estudo em ambiente autorizado. A implementação será visível e baseada em entradas fornecidas voluntariamente pelo usuário. Não haverá captura oculta de teclas globais, persistência, ocultação de processos ou envio automático/clandestino de dados.
+⚠️ **Uso responsável:** projeto exclusivamente para estudo em ambiente autorizado. A demonstração será visível e registrará apenas texto fornecido voluntariamente dentro da própria aplicação. Não haverá captura oculta de teclas globais, persistência, ocultação de processos ou envio automático/clandestino de dados.
 
-## Objetivos
+## 🎯 Objetivos
 
-- Entender o fluxo de entrada de dados em uma aplicação Python.
-- Construir um monitor demonstrativo que registre somente texto digitado dentro do próprio programa.
-- Aprender a armazenar logs de teste com segurança.
-- Identificar indicadores e comportamentos associados a keyloggers.
-- Documentar medidas de prevenção, detecção e resposta.
+- 🐍 Entender o fluxo de entrada de dados em uma aplicação Python.
+- 📝 Criar um simulador que registre somente texto digitado dentro do próprio programa.
+- 🔐 Aprender a armazenar dados de teste com segurança.
+- 🔎 Reconhecer indicadores e comportamentos associados a keyloggers.
+- 🛡️ Documentar medidas de prevenção, detecção e resposta.
 
-## Estrutura do projeto
+## 📁 Estrutura do projeto
 
 ```text
 keylogger-simulation/
 ├── README.md
 ├── .gitignore
+├── SECURITY_ANALYSIS.md
 ├── src/
-│   └── keylogger/
-│       └── .gitkeep
-├── docs/
-│   ├── SECURITY_ANALYSIS.md
-│   └── .gitkeep
-├── tests/
-│   └── .gitkeep
-├── samples/
-│   └── .gitkeep
-└── logs/
-    └── .gitkeep
+└── screenshots/
 ```
 
-| Diretório | Finalidade |
+| Arquivo/pasta | Finalidade |
 |---|---|
-| `src/keylogger/` | Código-fonte do simulador visível. |
-| `docs/` | Análises técnicas, limitações e documentação defensiva. |
-| `tests/` | Testes automatizados. |
-| `samples/` | Dados fictícios e não sensíveis para demonstração. |
-| `logs/` | Saídas locais de testes; arquivos reais de log não devem ser publicados. |
+| `src/` | Código-fonte do simulador. |
+| `screenshots/` | Capturas de tela que documentam a evolução do projeto. |
+| `SECURITY_ANALYSIS.md` | Análise dos riscos e das medidas defensivas. |
 
-## Requisitos
+## ⚙️ Requisitos
 
-- Python 3.10 ou superior (a versão exata será validada durante a implementação).
+- Python 3.10 ou superior.
 - Git.
-- Bibliotecas adicionais serão listadas em `requirements.txt`, caso sejam necessárias.
+- Bibliotecas adicionais serão documentadas quando forem necessárias.
 
-## Como o laboratório será desenvolvido
+## 🧭 Etapas de desenvolvimento
 
 1. **Fundamentos:** compreender o escopo, o fluxo de entrada e os riscos.
-2. **Simulador local:** criar uma aplicação que recebe texto voluntariamente e registra eventos apenas dentro dela.
-3. **Armazenamento:** implementar gravação controlada, encerramento e tratamento de erros.
+2. **Simulador local:** receber texto voluntariamente dentro da aplicação.
+3. **Armazenamento:** implementar gravação controlada e tratamento de erros.
 4. **Testes:** validar o comportamento com dados fictícios.
-5. **Análise defensiva:** documentar sinais de alerta, prevenção e resposta a incidentes.
+5. **Análise defensiva:** registrar sinais de alerta, prevenção e resposta a incidentes.
 
-## Segurança e uso responsável
+## 🔒 Segurança
 
 - Execute somente em dispositivos e ambientes sob sua autorização.
 - Não digite senhas, dados pessoais ou informações reais durante os testes.
-- Não inclua logs, credenciais, tokens ou chaves no Git.
+- Nunca publique logs, credenciais, tokens ou chaves.
 - O simulador não deve operar em segundo plano nem monitorar outros aplicativos.
-- Qualquer compartilhamento de relatório deve ser iniciado manualmente e conter apenas dados fictícios.
+- Qualquer compartilhamento de relatório deve ser manual e conter somente dados fictícios.
 
-## Status
+## 📸 Evidências do projeto
 
-<badge>Em desenvolvimento</badge>
+As capturas de tela da criação, desenvolvimento e testes ficam reunidas em `screenshots/`. Use nomes claros e em ordem cronológica.
 
-Neste primeiro commit, o repositório contém a estrutura inicial e a documentação do projeto. Os módulos serão adicionados e testados gradualmente.
+## 🚧 Status
 
-## Aprendizados esperados
+**Em desenvolvimento.** A estrutura foi simplificada para manter o projeto direto e fácil de acompanhar. Os módulos serão adicionados e testados gradualmente.
 
-Ao final, o objetivo é conseguir explicar o funcionamento de um registrador de entradas em contexto controlado, reconhecer seus riscos e apresentar medidas defensivas — não criar uma ferramenta de vigilância.
+## 🧠 Aprendizado esperado
+
+Ao final, a meta é explicar como funciona o registro de entradas em um contexto controlado, reconhecer seus riscos e apresentar medidas defensivas — não criar uma ferramenta de vigilância.
