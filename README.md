@@ -1,16 +1,16 @@
 # ⌨️ Keylogger Simulation Lab
 
-> 🛡️ Laboratório educacional em Python para estudar o registro de entradas e entender como identificar e reduzir riscos associados a keyloggers.
+> 🛡️ Laboratório educacional em Python para estudar o registro de entradas e compreender riscos e medidas defensivas relacionados a keyloggers.
 
-⚠️ **Uso responsável:** projeto exclusivamente para estudo em ambiente autorizado. A demonstração será visível e registrará apenas texto fornecido voluntariamente dentro da própria aplicação. Não haverá captura oculta de teclas globais, persistência, ocultação de processos ou envio automático/clandestino de dados.
+⚠️ **Uso responsável:** projeto destinado a estudo em ambiente autorizado. As demonstrações devem ser visíveis e limitadas a dados fornecidos voluntariamente dentro da aplicação. Não utilize captura oculta de teclas globais, persistência, ocultação de processos ou envio clandestino de dados.
 
 ## 🎯 Objetivos
 
-- 🐍 Entender o fluxo de entrada de dados em uma aplicação Python.
-- 📝 Criar um simulador que registre somente texto digitado dentro do próprio programa.
-- 🔐 Aprender a armazenar dados de teste com segurança.
-- 🔎 Reconhecer indicadores e comportamentos associados a keyloggers.
-- 🛡️ Documentar medidas de prevenção, detecção e resposta.
+- 🐍 Compreender o fluxo de entrada de dados em uma aplicação Python.
+- 📝 Estudar o registro controlado de texto fornecido voluntariamente.
+- 🔐 Conhecer práticas seguras de armazenamento de dados de teste.
+- 🔎 Reconhecer riscos e comportamentos associados a keyloggers.
+- 🛡️ Documentar prevenção, detecção e resposta.
 
 ## 📁 Estrutura do projeto
 
@@ -19,46 +19,46 @@ keylogger-simulation/
 ├── README.md
 ├── .gitignore
 ├── SECURITY_ANALYSIS.md
-├── src/
 └── screenshots/
+    ├── 1- Criando função para o ransoware.png
+    ├── 2- Executando o ransoware.png
+    ├── 3- Criando arquivo para descriptografar.png
+    ├── 4- Executando descriptografar.py.png
+    ├── 5- Criando keylogger.py.png
+    └── 6- Criando arquivo de exportação.png
 ```
 
 | Arquivo/pasta | Finalidade |
 |---|---|
-| `src/` | Código-fonte do simulador. |
-| `screenshots/` | Capturas de tela que documentam a evolução do projeto. |
+| `README.md` | Apresentação e documentação principal. |
+| `.gitignore` | Evita versionar arquivos locais e dados sensíveis. |
 | `SECURITY_ANALYSIS.md` | Análise dos riscos e das medidas defensivas. |
+| `screenshots/` | Evidências visuais selecionadas do desenvolvimento. |
 
-## ⚙️ Requisitos
+## ⚙️ Requisitos de estudo
 
 - Python 3.10 ou superior.
 - Git.
-- Bibliotecas adicionais serão documentadas quando forem necessárias.
-
-## 🧭 Etapas de desenvolvimento
-
-1. **Fundamentos:** compreender o escopo, o fluxo de entrada e os riscos.
-2. **Simulador local:** receber texto voluntariamente dentro da aplicação.
-3. **Armazenamento:** implementar gravação controlada e tratamento de erros.
-4. **Testes:** validar o comportamento com dados fictícios.
-5. **Análise defensiva:** registrar sinais de alerta, prevenção e resposta a incidentes.
+- Conhecimentos básicos de programação e segurança da informação.
 
 ## 🔒 Segurança
 
-- Execute somente em dispositivos e ambientes sob sua autorização.
-- Não digite senhas, dados pessoais ou informações reais durante os testes.
-- Nunca publique logs, credenciais, tokens ou chaves.
-- O simulador não deve operar em segundo plano nem monitorar outros aplicativos.
-- Qualquer compartilhamento de relatório deve ser manual e conter somente dados fictícios.
+- Execute demonstrações somente em dispositivos e ambientes sob sua autorização.
+- Utilize exclusivamente dados fictícios nos testes.
+- Nunca publique logs reais, credenciais, tokens ou chaves.
+- Não execute ferramentas de monitoramento de forma oculta ou contra terceiros.
+- Compartilhamento de relatórios deve ser manual, explícito e autorizado.
 
-## 📸 Evidências do projeto
+## 📸 Evidências
 
-As capturas de tela da criação, desenvolvimento e testes ficam reunidas em `screenshots/`. Use nomes claros e em ordem cronológica.
+As capturas selecionadas estão reunidas em `screenshots/`. Foram mantidas somente as evidências numeradas de 1 a 6.
 
-## 🚧 Status
+## ✅ Status
 
-**Em desenvolvimento.** A estrutura foi simplificada para manter o projeto direto e fácil de acompanhar. Os módulos serão adicionados e testados gradualmente.
+**Projeto concluído.**
 
-## 🧠 Aprendizado esperado
+A documentação principal, a análise de segurança e a organização das evidências foram finalizadas. Este repositório permanece como material educacional; a conclusão da documentação não deve ser interpretada como autorização para monitorar dispositivos ou coletar dados de terceiros.
 
-Ao final, a meta é explicar como funciona o registro de entradas em um contexto controlado, reconhecer seus riscos e apresentar medidas defensivas — não criar uma ferramenta de vigilância.
+## 🧠 Aprendizados
+
+O projeto reúne conceitos de Python, registro e tratamento de dados, criptografia, análise de riscos e boas práticas de segurança da informação.
