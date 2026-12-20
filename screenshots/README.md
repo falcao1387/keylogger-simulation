@@ -1,21 +1,19 @@
-# Screenshots do projeto
+# 📸 Capturas de tela
 
-Use esta pasta para guardar capturas de tela que documentem a evolução do laboratório.
+Coloque nesta pasta todos os prints que documentam a evolução do projeto, sem precisar criar subpastas.
 
-## Organização
+Sugestões de nomes:
 
-- `01-repository-setup/`: criação e configuração do repositório.
-- `02-file-creation/`: criação da estrutura de pastas e arquivos.
-- `03-development/`: etapas de desenvolvimento no editor.
-- `04-execution/`: execução da aplicação com dados fictícios.
-- `05-tests/`: testes e resultados.
-- `06-analysis/`: evidências da análise defensiva.
+- `01-repositorio-criado.png`
+- `02-arquivos-criados.png`
+- `03-codigo-no-editor.png`
+- `04-programa-em-execucao.png`
+- `05-testes-realizados.png`
+- `06-analise-defensiva.png`
 
-## Cuidados antes de publicar
+## 🔐 Antes de publicar
 
-- Oculte nomes de usuário, caminhos pessoais e informações privadas quando necessário.
-- Nunca inclua senhas, tokens, chaves, e-mails pessoais ou dados reais.
+- Oculte nomes de usuário, caminhos pessoais e informações privadas.
+- Nunca mostre senhas, tokens, chaves ou dados pessoais.
 - Use somente dados fictícios nas demonstrações.
-- Não publique capturas contendo logs com informações sensíveis.
-
-Prefira nomes descritivos, por exemplo: `01-repository-created.png` ou `02-project-folders.png`.
+- Não publique capturas com logs que contenham informações sensíveis.
